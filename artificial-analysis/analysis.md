@@ -18,64 +18,15 @@ Notes:
 - The selected variants are high-capability variants shown on Artificial Analysis. Other effort/variant levels are available for these model families.
 - Artificial Analysis lists many additional models and providers on its leaderboards.
 
-===============================================================
-                  AI MODEL COMPARISON
-===============================================================
+## Model Comparison Table
 
-MODEL: Claude Fable 5.2
-Intelligence Index       : 65
-Cost per Task            : $26.54
-Time per Task            : 40.9 min
-First Token Time         : 211.90 sec
-Context Window           : 1M
-Input Price              : $8.00 / 1M tokens
-Output Price             : $40.00 / 1M tokens
-
----------------------------------------------------------------
-
-MODEL: GPT-6.2 Astra
-Intelligence Index       : 62
-Cost per Task            : $4.00
-Time per Task            : 16.4 min
-First Token Time         : 186.94 sec
-Context Window           : 1M
-Input Price              : $8.00 / 1M tokens
-Output Price             : $40.00 / 1M tokens
-
----------------------------------------------------------------
-
-MODEL: GPT-6.2 Sol
-Intelligence Index       : 57
-Cost per Task            : $1.01
-Time per Task            : 10.3 min
-First Token Time         : 101.49 sec
-Context Window           : 1M
-Input Price              : $2.00 / 1M tokens
-Output Price             : $10.00 / 1M tokens
-
----------------------------------------------------------------
-
-MODEL: Gemini 4 Neon
-Intelligence Index       : 62
-Cost per Task            : $6.44
-Time per Task            : 23.3 min
-First Token Time         : 66.55 sec
-Context Window           : 1M
-Input Price              : $3.00 / 1M tokens
-Output Price             : $15.00 / 1M tokens
-
----------------------------------------------------------------
-
-MODEL: DeepSeek V4.1 Flash 1017
-Intelligence Index       : 32
-Cost per Task            : $0.60
-Time per Task            : 13.2 min
-First Token Time         : 42.33 sec
-Context Window           : 1M
-Input Price              : $0.30 / 1M tokens
-Output Price             : $1.20 / 1M tokens
-
-===============================================================
+| Model | Intelligence Index | Cost per Task (USD) | Time per Task (min) | Time to First Answer Token (s) | Context Window | Input Price ($/1M tokens) | Output Price ($/1M tokens) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Claude Fable 5.2 (Max, Default Fallback) | 65 | $26.54 | 40.9 | 211.90 | 1M | $8.00 | $40.00 |
+| GPT-6.2 Astra (Max) | 62 | $4.00 | 16.4 | 186.94 | 1M | $8.00 | $40.00 |
+| GPT-6.2 Sol (Max) | 57 | $1.01 | 10.3 | 101.49 | 1M | $2.00 | $10.00 |
+| Gemini 4 Neon (Xhigh) | 62 | $6.44 | 23.3 | 66.55 | 1M | $3.00 | $15.00 |
+| DeepSeek V4.1 Flash 1017 (Max) | 32 | $0.60 | 13.2 | 42.33 | 1M | $0.30 | $1.20 |
 
 Sources: [LLM Leaderboard](https://artificialanalysis.ai/leaderboards/models), [Models comparison](https://artificialanalysis.ai/models), and the individual model pages linked above.
 
